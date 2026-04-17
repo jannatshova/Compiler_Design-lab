@@ -1,0 +1,33 @@
+Lexeme         Token Name     Attribute Value
+---------------------------------------------
+int            KEYWORD        -
+main           ID             pointer to symbol table entry
+(              LPAREN         -
+)              RPAREN         -
+{              LBRACE         -
+int            KEYWORD        -
+a              ID             pointer to symbol table entry
+=              ASSIGN         -
+0.5            FLOAT          0.5
+,              COMMA          -
+b1             ID             pointer to symbol table entry
+,              COMMA          -
+sum            ID             pointer to symbol table entry
+;              SEMICOLON      -
+sum            ID             pointer to symbol table entry
+=              ASSIGN         -
+a              ID             pointer to symbol table entry
++              PLUS           -
+12.5           FLOAT          12.5
+;              SEMICOLON      -
+return         KEYWORD        -
+;              SEMICOLON      -
+}              RBRACE         -
+
+Symbol Table:
+Symbol         Token          Type      Line
+--------------------------------------------------
+main           ID             int       2
+a              ID             int       3
+b1             ID             Unknown   3
+sum            ID             Unknown   3

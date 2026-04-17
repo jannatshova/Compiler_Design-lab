@@ -1,0 +1,27 @@
+#include <stdio.h>  // This is an include directive
+
+/* 
+   This is a multi-line comment
+   It spans multiple lines 
+*/
+
+int main() {
+    
+    // Print a hello message
+    printf("Hello, World!\n"); 
+
+    // Variable declaration and initialization
+    int x = 10;  
+    
+    /* 
+       Another multi-line comment
+    */
+    int y = 20; // Single-line comment
+
+    float z= 40.0; //double
+
+    // Print the values of x and y
+    printf("x = %d, y = %d , z= %f\n", x, y,z);
+
+    return 0; // End of the program
+}

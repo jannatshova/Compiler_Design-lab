@@ -1,0 +1,81 @@
+#include <stdio.h>  
+
+
+
+int main() {
+    
+    
+    printf("Hello, World!\n"); 
+
+    
+    int x = 10;  
+    
+    
+    int y = 20; 
+
+    float z= 40.0; 
+
+    
+    printf("x = %d, y = %d , z= %f\n", x, y,z);
+
+    return 0; 
+}
+
+Keywords found in the code:
+int
+return
+
+Special symbols found in the code:
+Symbol     Name                     
+---------- -------------------------
+ #          Hashtag                  
+ <          Less than                
+ .          Dot                      
+ >          Greater than             
+ (          first bracket            
+ )          Closing of fist bracket  
+ (          first bracket            
+ ,          Comma                    
+ !          Exclamation Mark         
+ )          Closing of fist bracket  
+ ;          Semicolon                
+ =          Equal to                 
+ ;          Semicolon                
+ =          Equal to                 
+ ;          Semicolon                
+ =          Equal to                 
+ .          Dot                      
+ ;          Semicolon                
+ (          first bracket            
+ =          Equal to                 
+ %          Percentage               
+ ,          Comma                    
+ =          Equal to                 
+ %          Percentage               
+ ,          Comma                    
+ =          Equal to                 
+ %          Percentage               
+ ,          Comma                    
+ ,          Comma                    
+ ,          Comma                    
+ )          Closing of fist bracket  
+ ;          Semicolon                
+ ;          Semicolon                
+
+Variables and their types found in the code:
+Variable Name        Variable Type  
+-------------------- ---------------
+main                 int            
+x                    int            
+y                    int            
+z                    float          
+
+ Numbers found in the code:
+Number         
+---------------
+40.0            float     
+10              int       
+20              int       
+40              int       
+0               int       
+0               int       
